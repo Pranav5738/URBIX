@@ -13,8 +13,10 @@ venv/
 .env.*
 
 # Data files
-data/raw/
-data/processed/
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
 
 # IDE
 .vscode/
