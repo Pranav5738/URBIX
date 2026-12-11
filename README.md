@@ -20,13 +20,19 @@ Python analysis uses Pandas, NumPy, Matplotlib, and Seaborn. Excel workbooks are
 
 ## Dashboard Preview
 
-The Power BI report file is available at [`URBIX Report.pbix`](./URBIX%20Report.pbix). It contains three report pages. Dashboard image previews are not currently present in the repository; add exported screenshots at the paths below to display them here.
+The Power BI report file is available at [`URBIX Report.pbix`](./URBIX%20Report.pbix). It contains three report pages, previewed below.
 
-| Report page | Screenshot to add |
-|---|---|
-| Taxi Business Intelligence | `assets/dashboards/taxi-business-intelligence.png` |
-| EV Charging Intelligence | `assets/dashboards/ev-charging-intelligence.png` |
-| Executive Overview | `assets/dashboards/executive-overview.png` |
+### Taxi Business Intelligence
+
+![Taxi Business Intelligence dashboard](assets/dashboards/taxi-business-intelligence.png)
+
+### EV Charging Intelligence
+
+![EV Charging Intelligence dashboard](assets/dashboards/ev-charging-intelligence.png)
+
+### Executive Overview
+
+![Executive Overview dashboard](assets/dashboards/executive-overview.png)
 
 ## Project Overview
 
